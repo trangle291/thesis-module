@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- 1. Menu Gốc (Root Menu hiển thị trên thanh menu chính) -->
+    <menuitem id="menu_thesis_root" 
+              name="Thesis" 
+              web_icon="thesis,static/description/icon.png"/>
+
+    <!-- 2. Menu Danh Mục (Category Menu nằm bên dưới Root) -->
+    <menuitem id="menu_thesis_student_category" 
+              name="Management" 
+              parent="menu_thesis_root" 
+              sequence="10"/>
+
+    <!-- 3. Menu Con mở View danh sách Sinh viên -->
+    <menuitem id="menu_thesis_student" 
+              name="Students" 
+              parent="menu_thesis_student_category" 
+              action="action_thesis_student" 
+              sequence="10"/>
+</odoo>

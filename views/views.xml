@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+<!--
+    <record model="ir.ui.view" id="thesis.list">
+      <field name="name">thesis list</field>
+      <field name="model">thesis.thesis</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </list>
+      </field>
+    </record>
+-->
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="thesis.action_window">
+      <field name="name">thesis window</field>
+      <field name="res_model">thesis.thesis</field>
+      <field name="view_mode">list,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="thesis.action_server">
+      <field name="name">thesis server</field>
+      <field name="model_id" ref="model_thesis_thesis"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "list,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="thesis" id="thesis.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="thesis.menu_1" parent="thesis.menu_root"/>
+    <menuitem name="Menu 2" id="thesis.menu_2" parent="thesis.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="thesis.menu_1_list" parent="thesis.menu_1"
+              action="thesis.action_window"/>
+    <menuitem name="Server to list" id="thesis" parent="thesis.menu_2"
+              action="thesis.action_server"/>
+-->
+  </data>
+</odoo>
